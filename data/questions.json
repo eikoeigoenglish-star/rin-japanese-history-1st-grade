@@ -816,7 +816,7 @@
   { "id": "g1-2025-18", "year": 2025, "questionNumber": 18, "type": "choice", "image": "images/g1-2025-18.png", "answer": "4" },
   { "id": "g1-2025-19", "year": 2025, "questionNumber": 19, "type": "choice", "image": "images/g1-2025-19.png", "answer": "1" },
   { "id": "g1-2025-20", "year": 2025, "questionNumber": 20, "type": "choice", "image": "images/g1-2025-20.png", "answer": "1" },
-  { "id": "g1-2025-21", "year": 2025, "questionNumber": 21, "type": "short", "image": "images/g1-2025-21.png", "answer": "松原客院" },
+  { "id": "g1-2025-21", "year": 2025, "questionNumber": 21, "type": "short", "image": "images/g1-2025-21.png", "answer": "松原客館" },
   { "id": "g1-2025-22", "year": 2025, "questionNumber": 22, "type": "short", "image": "images/g1-2025-22.png", "answer": "韓鍛冶部" },
   {
     "id": "g1-2025-23",
